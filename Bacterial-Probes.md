@@ -1,0 +1,3 @@
+[Bacterial Probes](https://www.creative-bioarray.com/products/bacterial-probes-list-214.htm) were designed by sequencing the 16S rRNA for each bacterium, identifying hypervariable regions, and chemically synthesizing species-specific probes. These probes were specific when tested against a panel of nucleic acids from closely related bacteria.
+
+Our specialists from Creative Bioarray have developed a more rapid identification assay using species- or genus-specific probes. Creative Bioarray is one of the well-recognized experts who is professional in FISH technologies for a broad range of project objective. With years of experience, our scientists can offer high-quality FISH analysis of microorganisms to meet your demands.
